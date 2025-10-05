@@ -1,0 +1,75 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "bankAddress",
+						"type": "address"
+					}
+				],
+				"name": "deposit",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"solidity/p2/IERC20User.sol": "BankUser"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"solidity/p2/IBANK.sol": {
+			"keccak256": "0x03e33d89c0f4f67ae270211e7f02828fc93ed83d712de8a79fda981fbb0b67fc",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a0e7daf8e5b52e9a469f25dd88465cd3568fa6800cfefa8a5575e8fe71cd00cd",
+				"dweb:/ipfs/QmNMYMZAJd8247KJRTpfFjqQcwv7XmEcw6o3GskzQkzWMN"
+			]
+		},
+		"solidity/p2/IERC20.sol": {
+			"keccak256": "0xf496ed5c8ec59a0094455724cd72e783a6e1e8f6ade3db951aafeba50b812a16",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://194e4a7380c2711c8031966c4f60034a15dc92bcb747c2fdf92fe596e1cc84e4",
+				"dweb:/ipfs/QmNsLczn85jzH9o15LNeK6sh2EokP7Y5pmmiqgxEQ9UNt8"
+			]
+		},
+		"solidity/p2/IERC20User.sol": {
+			"keccak256": "0x6d28472ec283b3471a9a6a53c0b300da26fdfd380eaa68e97be2ca1c1c95b443",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://96d9b63f38dbe2f7485bc5769e82fe7cc51ffce9808f2b01b02455fe8d775e7f",
+				"dweb:/ipfs/QmZAXpkWGP9c3BUyZssd656j5oPtNavcnfaBeqf242NVds"
+			]
+		}
+	},
+	"version": 1
+}
