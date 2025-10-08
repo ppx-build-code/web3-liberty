@@ -9,6 +9,8 @@ contract BeggingContract {
         _;
     }
 
+    event Donation(address indexed donatePerson, uint256 amount);
+
     mapping(address => uint256) donationAmounts;
     address[] donationPersons;
 
@@ -21,6 +23,7 @@ contract BeggingContract {
     function donate() public payable returns (bool) {
         donationAmounts[msg.sender] = msg.value;
         donationPersons.push(msg.sender);
+        emit Donation(msg.sender, msg.value);
         return true;
     }
 

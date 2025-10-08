@@ -11,6 +11,25 @@
 				"type": "constructor"
 			},
 			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "donatePerson",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "Donation",
+				"type": "event"
+			},
+			{
 				"inputs": [],
 				"name": "donate",
 				"outputs": [
@@ -84,11 +103,11 @@
 	},
 	"sources": {
 		"solidity/p2/BeggingContract.sol": {
-			"keccak256": "0x63eae054db05b5c185a8970bf9044b82aeb9c87a3104f897759bcfee211a9038",
+			"keccak256": "0x502790ff5bd7c014c77ba135013aac602d637dec36ede7b2c25abd7de62f85ec",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://809afd7a6ff05691cba7e51570d5b76375d2e58aa83a7e73dd4ca1f22603dac0",
-				"dweb:/ipfs/QmTKExuoKYXdQUpyD72vhf4kPmgAQbVhfs4QLLsmb1cpYp"
+				"bzz-raw://c88475cbbf3cdce41dde8a2ada7e093170481b061945adbb5023afc8c5de9375",
+				"dweb:/ipfs/QmeLdES6ktxFVi24LRGH5ohqXkC3B594hMTK5dWiqbjZrF"
 			]
 		}
 	},
