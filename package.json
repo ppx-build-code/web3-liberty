@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "@openzeppelin/hardhat-upgrades": "^3.9.1",
+    "@rocketh/diamond": "^0.15.3",
+    "@rocketh/doc": "^0.15.7",
+    "@rocketh/export": "^0.15.7",
+    "@rocketh/proxy": "^0.15.4",
+    "@rocketh/verifier": "^0.15.10"
+  }
+}

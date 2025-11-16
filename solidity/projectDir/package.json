@@ -1,0 +1,32 @@
+{
+  "name": "projectDir",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.0.3",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.0",
+    "@rocketh/deploy": "^0.15.1",
+    "@rocketh/diamond": "^0.15.3",
+    "@rocketh/doc": "^0.15.7",
+    "@rocketh/export": "^0.15.7",
+    "@rocketh/proxy": "^0.15.4",
+    "@rocketh/read-execute": "^0.15.1",
+    "@rocketh/verifier": "^0.15.10",
+    "@types/node": "^22.18.8",
+    "earl": "^2.0.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.0.7",
+    "hardhat-deploy": "^2.0.0-next.52",
+    "rocketh": "^0.15.7",
+    "typescript": "~5.8.0",
+    "viem": "^2.38.0"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^1.5.0",
+    "@chainlink/local": "^0.2.3",
+    "@openzeppelin/contracts": "^5.4.0"
+  },
+  "imports": {
+    "#rocketh": "./rocketh.js"
+  }
+}
